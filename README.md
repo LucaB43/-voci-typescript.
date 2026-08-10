@@ -68,7 +68,7 @@ L'output mostrerà in console l'intera simulazione: iscrizioni ai programmi, pub
 
 ## 👤 Autore
 
-Luca Borghetti — giornalista sportivo per [11contro11](https://www.11contro11.it/) e studente Full Stack Development & Agents AI presso start2impact University.
+Luca Borghetti — Studente Full Stack Development & Agents AI presso start2impact.
 
 Repository: [github.com/LucaB43/voci-typescript](https://github.com/LucaB43/voci-typescript)
 
